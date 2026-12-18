@@ -222,3 +222,25 @@ GitHub: https://github.com/kusuma337
 ---
 
 **IncidentDNA — Investigate. Remember. Improve.**
+
+## Project Screenshots
+
+### IncidentDNA Demonstration 1
+
+![IncidentDNA Demo 1](screenshots/Screenshot%202026-12-18%20191710.png)
+
+### IncidentDNA Demonstration 2
+
+![IncidentDNA Demo 2](screenshots/Screenshot%202026-12-18%20192008.png)
+
+### IncidentDNA Demonstration 3
+
+![IncidentDNA Demo 3](screenshots/Screenshot%202026-12-18%20195838.png)
+
+### IncidentDNA Demonstration 4
+
+![IncidentDNA Demo 4](screenshots/Screenshot%202026-12-18%20195938.png)
+
+### IncidentDNA Demonstration 5
+
+![IncidentDNA Demo 5](screenshots/image6.png)
